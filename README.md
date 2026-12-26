@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/card.svg" alt="Beplore — Social media app" width="100%">
-</p>
-
 # Beplore
 
 A social media application: a React (Vite) single-page frontend backed by an Express API.
